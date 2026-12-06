@@ -159,7 +159,6 @@
   "source/productivity/handoff/agents/openai": "skills/productivity/handoff/agents/openai.yaml",
   "source/productivity/teach": "skills/productivity/teach/SKILL.md",
   "source/productivity/teach/agents/openai": "skills/productivity/teach/agents/openai.yaml",
-  "source/productivity/teach/glossary-format": "skills/productivity/teach/GLOSSARY-FORMAT.md",
   "source/productivity/teach/learning-record-format": "skills/productivity/teach/LEARNING-RECORD-FORMAT.md",
   "source/productivity/teach/mission-format": "skills/productivity/teach/MISSION-FORMAT.md",
   "source/productivity/teach/resources-format": "skills/productivity/teach/RESOURCES-FORMAT.md",
