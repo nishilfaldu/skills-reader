@@ -75,7 +75,7 @@ module.exports = {
       comment: "No dependency cycles. Scope to `^${R}/` if you want to allow cycles outside packages.",
       severity: "error",
       from: {},
-      to: { circular: true },
+      to: { circular: true, viaOnly: { dependencyTypesNot: ["type-only"] } },
     },
 
     // --- Layering (optional, off by default) ----------------------------------
@@ -92,6 +92,7 @@ module.exports = {
   ],
   options: {
     doNotFollow: { path: "node_modules" },
+    tsPreCompilationDeps: true,
     tsConfig: { fileName: "tsconfig.json" },
     enhancedResolveOptions: {
       extensions: [".ts", ".tsx", ".js", ".jsx", ".json"],
@@ -100,4 +101,4 @@ module.exports = {
 };
 ```
 
-Source: [`skills/in-progress/setup-ts-deep-modules/dependency-cruiser.config.cjs`](https://github.com/mattpocock/skills/blob/3e16bfae7f8810fc16e49adce5e7fe0773c79762/skills/in-progress/setup-ts-deep-modules/dependency-cruiser.config.cjs)
+Source: [`skills/in-progress/setup-ts-deep-modules/dependency-cruiser.config.cjs`](https://github.com/mattpocock/skills/blob/b2fb44151ea2afdfc7a15b5928eff495285e2dc4/skills/in-progress/setup-ts-deep-modules/dependency-cruiser.config.cjs)
