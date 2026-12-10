@@ -1,6 +1,7 @@
 {
   "title": "Out of scope",
   "pages": [
+    "doc-landing-flow",
     "frozen-misc-skills",
     "harness-name-collisions",
     "lazy-load-writing-for-agents",

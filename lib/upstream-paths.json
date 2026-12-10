@@ -39,6 +39,7 @@
   "repo/invocation": ".agents/invocation.md",
   "repo/writing-docs": ".agents/writing-docs.md",
   "scope": "SCOPE.md",
+  "scope/out-of-scope/doc-landing-flow": ".out-of-scope/doc-landing-flow.md",
   "scope/out-of-scope/frozen-misc-skills": ".out-of-scope/frozen-misc-skills.md",
   "scope/out-of-scope/harness-name-collisions": ".out-of-scope/harness-name-collisions.md",
   "scope/out-of-scope/lazy-load-writing-for-agents": ".out-of-scope/lazy-load-writing-for-agents.md",
