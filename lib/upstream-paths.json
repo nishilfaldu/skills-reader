@@ -32,7 +32,6 @@
   "repo/adr/0001-explicit-setup-pointer-only-for-hard-dependencies": ".agents/adr/0001-explicit-setup-pointer-only-for-hard-dependencies.md",
   "repo/adr/0002-ship-as-a-claude-code-plugin": ".agents/adr/0002-ship-as-a-claude-code-plugin.md",
   "repo/agents": "AGENTS.md",
-  "repo/claude": "CLAUDE.md",
   "repo/claude-plugin/marketplace": ".claude-plugin/marketplace.json",
   "repo/claude-plugin/plugin": ".claude-plugin/plugin.json",
   "repo/install-block": ".agents/install-block.md",
