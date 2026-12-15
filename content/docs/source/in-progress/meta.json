@@ -2,8 +2,8 @@
   "title": "In Progress",
   "pages": [
     "index",
-    "chief-of-staff",
     "claude-handoff",
+    "ea",
     "loop-me",
     "perfect-docs",
     "setup-ts-deep-modules",

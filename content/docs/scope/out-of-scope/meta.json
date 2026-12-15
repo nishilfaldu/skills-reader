@@ -3,6 +3,7 @@
   "pages": [
     "doc-landing-flow",
     "frozen-misc-skills",
+    "grilling-question-metadata",
     "harness-name-collisions",
     "lazy-load-writing-for-agents",
     "mainstream-issue-trackers-only",
